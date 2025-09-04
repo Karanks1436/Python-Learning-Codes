@@ -1,0 +1,13 @@
+first=input("Enter First Number: ")
+second=input("Enter Second Number: ")
+
+sum=int(first)+int(second)
+sub=int(first)-int(second)
+mul=int(first)*int(second)
+div=int(first)/int(second)
+mod=int(first)%int(second)
+print("The Sum of Numbers is: " ,sum)
+print("The Subtraction of Numbers is: " ,sub)
+print("The Multiplication of Numbers is: " ,mul)
+print("The Division of Numbers is: " ,div)
+print("The Modulus of Numbers is: " ,mod)
